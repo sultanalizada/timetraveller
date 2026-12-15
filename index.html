@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Time Traveller — Step into the scene.</title>
+  <meta name="description" content="Small-group film and cultural journeys across Sicily and Rome. Several films in one itinerary, local Made in Italy producers, and the Film Passport." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Time Traveller Home">
+        <svg class="brand-logo" viewBox="0 0 80 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Compass needle arm (top right) -->
+          <polygon points="10,27 36,13 38,18 12,29" fill="#1F5E86" />
+          <polygon points="36,13 74,2 38,18" fill="#E0912F" />
+          <!-- Hinge -->
+          <circle cx="10" cy="27" r="4.5" fill="#FFFFFF" stroke="#1B1A17" stroke-width="2.5" />
+          <!-- Clapperboard base -->
+          <path d="M5 32 H70 V56 C70 59.3137 67.3137 62 64 62 H11 C7.68629 62 5 59.3137 5 56 V32 Z" fill="#1B1A17" />
+          <!-- Diagonal stripes -->
+          <polygon points="14,32 23,32 18,39 9,39" fill="#FFFFFF" />
+          <polygon points="30,32 39,32 34,39 25,39" fill="#FFFFFF" />
+          <polygon points="46,32 55,32 50,39 41,39" fill="#FFFFFF" />
+          <polygon points="62,32 69,32 65,39 57,39" fill="#FFFFFF" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">TIME TRAVELLER</span>
+          <span class="brand-tagline">Step into the scene.</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="#trips">Trips</a>
+        <a href="#value">Value &amp; Booking</a>
+        <a href="#passport">Film Passport</a>
+        <a href="#journal">Journal</a>
+        <a href="#newsletter">Now Showing</a>
+        <a href="#booking-calculator" class="btn btn-primary btn-sm">Plan &amp; Book</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Small-Group Screen Tourism in Italy</p>
+          <h1>STEP INTO THE SCENE.</h1>
+          <p class="hero-lead">
+            Scheduled small-group journeys that weave multiple iconic films, real filming locations, and authentic <em>Made in Italy</em> producers into one seamless itinerary.
+          </p>
+          <div class="hero-actions">
+            <a href="#trips" class="btn btn-primary">Explore 2027 Trips</a>
+            <a href="#passport" class="btn btn-outline">See the Film Passport</a>
+          </div>
+          <ul class="hero-highlights">
+            <li><strong>3+ Films</strong> per itinerary</li>
+            <li><strong>30% Deposit</strong> to reserve</li>
+            <li><strong>80%+ Local</strong> Italian suppliers</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="mood-card mood-sicily">
+            <div class="mood-badge">Sicily on Screen · 7 Days</div>
+            <h2>SUN, SEA &amp; CINEMA</h2>
+            <p>Savoca · Taormina · Modica · Etna · Ortigia · Ragusa</p>
+            <div class="mood-price">From €2,490 · Departures Apr–Oct</div>
+          </div>
+          <div class="mood-card mood-rome">
+            <div class="mood-badge mood-badge-dark">Roman Holiday Retraced</div>
+            <h2>ROME IN 1953</h2>
+            <p>Via Margutta 51 · Bocca della Verità · Piazza Venezia</p>
+            <div class="mood-price">From €1,290 · Year-round &amp; Autumn</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trips Section -->
+    <section id="trips" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">2027 Departures</p>
+          <h2>TWO SIGNATURE ITINERARIES</h2>
+          <p class="section-sub">
+            Every trip is led by a film-expert guide, visits famous sites outside peak hours, and connects classic cinema with living local artisans.
+          </p>
+        </div>
+
+        <div class="trips-grid">
+          <!-- Sicily on Screen -->
+          <article class="trip-card trip-sicily">
+            <div class="trip-banner trip-banner-amber">
+              <span class="trip-tag">Flagship · 7 Days</span>
+              <span class="trip-dates">First departures: 14 &amp; 24 April 2027</span>
+            </div>
+            <div class="trip-body">
+              <div class="trip-title-row">
+                <h3>SICILY ON SCREEN</h3>
+                <div class="price-pill">From <strong>€2,490</strong></div>
+              </div>
+              <p class="trip-desc">
+                Seven days across Eastern and Southern Sicily linking <em>The Godfather</em> (55th Anniversary), <em>Inspector Montalbano</em>, <em>The White Lotus</em>, and Sicilian cinema heritage—never relying on a single title.
+              </p>
+
+              <div class="trip-columns">
+                <div>
+                  <h4>Key Scenes &amp; Places</h4>
+                  <ul>
+                    <li>Bar Vitelli &amp; main square in Savoca</li>
+                    <li>Taormina &amp; Ortigia historic centres</li>
+                    <li>Montalbano walk: Scicli, Punta Secca, Ragusa Ibla</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Made in Italy &amp; Kit</h4>
+                  <ul>
+                    <li>Granita tasting, Modica IGP chocolate &amp; Etna winemaker</li>
+                    <li>Early starts &amp; long lunches in July–August</li>
+                    <li>Full Welcome Kit: Film Passport, tote, bottle &amp; pin</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="trip-footer">
+                <span class="amber-note">Season: April – October 2027</span>
+                <button class="btn btn-primary select-trip-btn" data-trip="sicily">Calculate Deposit</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Roman Holiday Retraced -->
+          <article class="trip-card trip-rome">
+            <div class="trip-banner trip-banner-black">
+              <span class="trip-tag">Classic Escape · Short Break</span>
+              <span class="trip-dates">Specials in October &amp; Low Season</span>
+            </div>
+            <div class="trip-body">
+              <div class="trip-title-row">
+                <h3>ROMAN HOLIDAY RETRACED</h3>
+                <div class="price-pill">From <strong>€1,290</strong></div>
+              </div>
+              <p class="trip-desc">
+                Step into black-and-white 1953 Rome and discover hidden filming locations across the Eternal City—from timeless classics to modern cinema moments.
+              </p>
+
+              <div class="trip-columns">
+                <div>
+                  <h4>Key Scenes &amp; Places</h4>
+                  <ul>
+                    <li>Via Margutta 51 &amp; Spanish Steps</li>
+                    <li>Bocca della Verità clapperboard moment</li>
+                    <li>Piazza Venezia Vespa route &amp; hidden film spots</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Experience &amp; Kit</h4>
+                  <ul>
+                    <li>Behind-the-scenes trivia with our film guide</li>
+                    <li>Curated partner cafés &amp; boutique stays</li>
+                    <li>Welcome Kit: Film Passport &amp; luggage tag</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="trip-footer">
+                <span class="rome-note">Ideal for couples &amp; solo film lovers</span>
+                <button class="btn btn-primary select-trip-btn" data-trip="rome">Calculate Deposit</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value & Booking Calculator -->
+    <section id="value" class="section section-tint">
+      <div class="container value-grid">
+        <div class="value-compare">
+          <p class="eyebrow">Why Travel With Us</p>
+          <h2>SHOWING THE VALUE, NOT JUST THE PRICE</h2>
+          <p>
+            Organising a multi-location film trip across Italy on your own means juggling trains, private drivers, sold-out tastings, and fragmented guides. Here is how Time Traveller compares:
+          </p>
+
+          <div class="compare-table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>What's Included</th>
+                  <th>Time Traveller</th>
+                  <th>DIY Trip</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Multi-film curated itinerary &amp; trivia</td>
+                  <td class="yes">Included</td>
+                  <td class="no">Hours of research</td>
+                </tr>
+                <tr>
+                  <td>Film-expert guide &amp; off-peak visits</td>
+                  <td class="yes">Included</td>
+                  <td class="no">Extra cost / crowds</td>
+                </tr>
+                <tr>
+                  <td>Exclusive Made in Italy producer tastings</td>
+                  <td class="yes">Guaranteed</td>
+                  <td class="no">Hard to book solo</td>
+                </tr>
+                <tr>
+                  <td>Stamped Film Passport &amp; Welcome Kit</td>
+                  <td class="yes">Included</td>
+                  <td class="no">Not available</td>
+                </tr>
+                <tr>
+                  <td>Flexible booking protection</td>
+                  <td class="yes">30% deposit</td>
+                  <td class="no">100% upfront</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="calculator-card" id="booking-calculator">
+          <h3>BOOKING &amp; DEPOSIT CALCULATOR</h3>
+          <p class="calc-sub">Book direct to unlock early-booking savings and reserve with a 30% deposit.</p>
+
+          <form id="calcForm" class="calc-form">
+            <label>
+              Choose Itinerary
+              <select id="calcTrip">
+                <option value="2490">Sicily on Screen (€2,490 / guest)</option>
+                <option value="1290">Roman Holiday Retraced (€1,290 / guest)</option>
+              </select>
+            </label>
+
+            <label>
+              Number of Travellers
+              <input type="number" id="calcGuests" min="1" max="12" value="2" />
+            </label>
+
+            <label class="check-row">
+              <input type="checkbox" id="calcEarly" checked />
+              <span>Book 120+ days ahead (<strong>10% Early-Booking Discount</strong>)</span>
+            </label>
+
+            <label class="check-row">
+              <input type="checkbox" id="calcFriends" />
+              <span>Friends' group discount (<strong>5% off</strong> for 3+ guests)</span>
+            </label>
+          </form>
+
+          <div class="calc-results">
+            <div class="calc-line">
+              <span>Standard total</span>
+              <span id="resBase">€4,980</span>
+            </div>
+            <div class="calc-line discount">
+              <span>Direct booking savings</span>
+              <span id="resDiscount">-€498</span>
+            </div>
+            <div class="calc-line total">
+              <span>Final trip price</span>
+              <strong id="resTotal">€4,482</strong>
+            </div>
+            <div class="calc-deposit-box">
+              <span>30% Deposit due today</span>
+              <strong id="resDeposit">€1,345</strong>
+            </div>
+          </div>
+
+          <button type="button" id="openBookingModalBtn" class="btn btn-primary btn-block">
+            Request Direct Booking
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Film Passport & Merch -->
+    <section id="passport" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Exclusive Experience</p>
+          <h2>THE FILM PASSPORT &amp; MERCHANDISE</h2>
+          <p class="section-sub">
+            Every guest receives our signature Film Passport at the hotel on Day 1. Collect physical stamps at partner venues and unlock your digital keepsake. Click the locations below to preview your stamps:
+          </p>
+        </div>
+
+        <div class="passport-grid">
+          <div class="passport-interactive">
+            <div class="passport-header">
+              <span>DIGITAL FILM PASSPORT PREVIEW</span>
+              <span id="stampCounter">1 / 4 Stamped</span>
+            </div>
+            <div class="stamps-grid" id="stampsGrid">
+              <button type="button" class="stamp-btn stamped" data-stamp="savoca">
+                <span class="stamp-city">SAVOCA</span>
+                <span class="stamp-film">Bar Vitelli · The Godfather</span>
+                <span class="stamp-status">STAMPED</span>
+              </button>
+              <button type="button" class="stamp-btn" data-stamp="modica">
+                <span class="stamp-city">MODICA</span>
+                <span class="stamp-film">IGP Chocolate Workshop</span>
+                <span class="stamp-status">CLICK TO STAMP</span>
+              </button>
+              <button type="button" class="stamp-btn" data-stamp="etna">
+                <span class="stamp-city">MOUNT ETNA</span>
+                <span class="stamp-film">Volcanic Winemaker</span>
+                <span class="stamp-status">CLICK TO STAMP</span>
+              </button>
+              <button type="button" class="stamp-btn" data-stamp="rome">
+                <span class="stamp-city">ROME</span>
+                <span class="stamp-film">Bocca della Verità · 1953</span>
+                <span class="stamp-status">CLICK TO STAMP</span>
+              </button>
+            </div>
+            <p class="passport-note">
+              On the final day, your Digital Film Passport invites you to share a review and post your journey with <strong>#StepIntoTheScene</strong>.
+            </p>
+          </div>
+
+          <div class="merch-card">
+            <h3>WELCOME KIT &amp; GIFT VOUCHERS</h3>
+            <ul class="merch-list">
+              <li>
+                <strong>Sicily Welcome Kit (Included)</strong>
+                <span>Film Passport, organic tote bag, insulated water bottle, and enamel clapperboard pin.</span>
+              </li>
+              <li>
+                <strong>Rome Welcome Kit (Included)</strong>
+                <span>Film Passport and bespoke Time Traveller luggage tag.</span>
+              </li>
+              <li>
+                <strong>Optional Merchandise</strong>
+                <span>Time Traveller cap <em>[€24]</em> &amp; illustrated film-location postcard set <em>[€14]</em>.</span>
+              </li>
+              <li>
+                <strong>"Give Someone a Scene" Gift Vouchers</strong>
+                <span>Available for Mother's Day, Father's Day, and Christmas.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journal: Where was it filmed? -->
+    <section id="journal" class="section section-tint">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">Editorial Journal</p>
+            <h2>"WHERE WAS IT FILMED?"</h2>
+          </div>
+          <div class="filter-pills" id="journalFilters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="trivia">Scenes &amp; Trivia</button>
+            <button class="filter-btn" data-filter="then-now">Then &amp; Now</button>
+            <button class="filter-btn" data-filter="producers">Made in Italy</button>
+          </div>
+        </div>
+
+        <div class="journal-grid" id="journalGrid">
+          <article class="journal-card" data-category="trivia">
+            <span class="j-tag">Scenes &amp; Trivia</span>
+            <h3>Why Roman Holiday Was Shot in Black and White</h3>
+            <p>It was originally meant to be filmed in Technicolor. Discover how budget choices turned 1953 Rome into timeless monochrome cinema.</p>
+            <button class="text-link read-story-btn" data-story="roman">Read story &rarr;</button>
+          </article>
+
+          <article class="journal-card" data-category="then-now">
+            <span class="j-tag">Then &amp; Now</span>
+            <h3>Bar Vitelli in Savoca: 55 Years Later</h3>
+            <p>Same historic stone bar, same lemon granita, still welcoming travellers to the hilltop square where Michael Corleone sat.</p>
+            <button class="text-link read-story-btn" data-story="vitelli">Read story &rarr;</button>
+          </article>
+
+          <article class="journal-card" data-category="producers">
+            <span class="j-tag">Made in Italy</span>
+            <h3>Grainy, Dark, IGP: The Chocolate Makers of Modica</h3>
+            <p>Meet the family workshop preserving cold-processed Sicilian chocolate traditions between Montalbano filming spots.</p>
+            <button class="text-link read-story-btn" data-story="modica">Read story &rarr;</button>
+          </article>
+
+          <article class="journal-card" data-category="trivia">
+            <span class="j-tag">Scenes &amp; Trivia</span>
+            <h3>Vigàta Exists: Walking the Montalbano Locations</h3>
+            <p>From the sunlit piazzas of Scicli to the seaside house in Punta Secca and the steps of Ragusa Ibla.</p>
+            <button class="text-link read-story-btn" data-story="montalbano">Read story &rarr;</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section id="newsletter" class="section section-dark">
+      <div class="container newsletter-box">
+        <div class="newsletter-copy">
+          <p class="eyebrow eyebrow-light">Twice a Month · Monday Morning</p>
+          <h2>"NOW SHOWING" NEWSLETTER</h2>
+          <p>
+            Get new filming locations on our radar, 55th anniversary Godfather Week previews, and early-booking departure alerts directly to your inbox.
+          </p>
+        </div>
+
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+          <button type="submit" class="btn btn-amber">Subscribe</button>
+          <p id="newsletterMsg" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">TIME TRAVELLER</div>
+        <p class="footer-tagline">Step into the scene.</p>
+        <p class="footer-meta">
+          Proposed social handle: <strong>@timetraveller.italy</strong><br />
+          #TimeTraveller #StepIntoTheScene #FilmPassport
+        </p>
+      </div>
+
+      <div>
+        <h4>Itineraries</h4>
+        <ul>
+          <li><a href="#trips">Sicily on Screen (€2,490)</a></li>
+          <li><a href="#trips">Roman Holiday Retraced (€1,290)</a></li>
+          <li><a href="#value">Booking Terms (30% Deposit)</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact &amp; Legal</h4>
+        <ul class="placeholder-list">
+          <li>Email: [info@timetraveller.italy]</li>
+          <li>Phone: [+39 000 000 0000]</li>
+          <li>Tour Licence: [IT-RM-0000]</li>
+          <li>VAT Number: [IT00000000000]</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2027 Time Traveller. Original illustrations &amp; cleared location photography only—no unlicensed film stills.</p>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <h3 id="modalTitle">Modal Title</h3>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
